@@ -737,6 +737,44 @@
       "updated": "2026-10-25",
       "visibility": "public",
       "publicLevel": "L3"
+    },
+    {
+      "id": "hos-001",
+      "title": "Airport Fliport Hotel: una referencia hotelera del grupo",
+      "country": "China",
+      "sector": "hospitality",
+      "language": "es",
+      "source": "https://hymobiliario.com/proyectos/biblioteca/hos-001/",
+      "summary": "Referencia comercial hotelera del grupo en China. Se utiliza para discutir una nueva adaptación; no se presenta como una entrega residencial local.",
+      "faq": [
+        {
+          "q": "¿La fotografía identifica un modelo de mueble?",
+          "a": "No. Seleccione por separado un producto documentado; la imagen del proyecto no acredita un código de fabricante."
+        },
+        {
+          "q": "¿Es un proyecto local en el mercado de destino?",
+          "a": "No. La referencia verificada está en Lanzhou, China. Un nuevo destino requiere definir su propio alcance y condiciones de entrega."
+        }
+      ]
+    },
+    {
+      "id": "hos-002",
+      "title": "Una referencia comercial del grupo para estudiar espacios",
+      "country": "Nigeria",
+      "sector": "hospitality",
+      "language": "es",
+      "source": "https://hymobiliario.com/proyectos/biblioteca/hos-002/",
+      "summary": "Referencia comercial hotelera del grupo en Nigeria. Se utiliza para discutir una nueva adaptación; no se presenta como una entrega residencial local.",
+      "faq": [
+        {
+          "q": "¿Es un caso de vivienda de Fenmi?",
+          "a": "No. Es una referencia comercial hotelera del grupo en Nigeria."
+        },
+        {
+          "q": "¿Las fotografías confirman un modelo o una ficha técnica del fabricante?",
+          "a": "No. Para un pedido nuevo, confirme por separado el modelo, las medidas, los acabados y las prestaciones requeridas. Una fotografía del proyecto no acredita un código de fabricante."
+        }
+      ]
     }
   ]
 }
