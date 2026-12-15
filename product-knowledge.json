@@ -1142,6 +1142,78 @@
       },
       "summary": "La T130 presenta diámetros de 1500, 1600 y 1800 mm, todos a 750 mm de altura. La imagen ayuda a estudiar el contorno de la base y la posición de los asientos; un aspecto brillante no confirma por sí solo la composición del material.",
       "scope": "Original model photograph; final material, accessories and order scope require confirmation."
+    },
+    {
+      "id": "DL-20143-1400",
+      "model": "DL-20143-1400",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20143-1400",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20143-1400/",
+      "image": "/images/manufacturer-models/dl-20143-1400.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 25,
+      "unverified": [
+        "currentdimensions",
+        "materialsconfiguration",
+        "includedaccessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20168-1400(L)",
+      "model": "DL-20168-1400(L)",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20168-1400(L)",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20168-1400-l/",
+      "image": "/images/manufacturer-models/dl-20168-1400-l.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 25,
+      "unverified": [
+        "currentdimensions",
+        "materialsconfiguration",
+        "includedaccessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20155",
+      "model": "DL-20155",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20155",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20155/",
+      "image": "/images/manufacturer-models/dl-20155.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 26,
+      "unverified": [
+        "currentdimensions",
+        "materialsconfiguration",
+        "includedaccessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20146-700(H)",
+      "model": "DL-20146-700(H)",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20146-700(H)",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20146-700-h/",
+      "image": "/images/manufacturer-models/dl-20146-700-h.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 26,
+      "unverified": [
+        "currentdimensions",
+        "materialsconfiguration",
+        "includedaccessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
     }
   ]
 }
