@@ -1214,6 +1214,82 @@
         "price",
         "delivery"
       ]
+    },
+    {
+      "id": "DL-20148(A)",
+      "model": "DL-20148(A)",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20148(A)",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20148-a/",
+      "image": "/images/manufacturer-models/dl-20148-a.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 27,
+      "selectionNotes": "Revise la posición del espejo con estante y reserve acceso a los puntos de agua del mueble suspendido.",
+      "unverified": [
+        "orderdimensions",
+        "materialsconfiguration",
+        "accessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20145",
+      "model": "DL-20145",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20145",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20145/",
+      "image": "/images/manufacturer-models/dl-20145.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 28,
+      "selectionNotes": "Compruebe el ancho disponible junto a la bañera y la apertura de los cajones antes de fijar la distribución.",
+      "unverified": [
+        "orderdimensions",
+        "materialsconfiguration",
+        "accessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20160",
+      "model": "DL-20160",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20160",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20160/",
+      "image": "/images/manufacturer-models/dl-20160.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 28,
+      "selectionNotes": "Prepare una selección para un baño compacto; confirme la distribución de almacenaje y las conexiones de la versión elegida.",
+      "unverified": [
+        "orderdimensions",
+        "materialsconfiguration",
+        "accessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
+    },
+    {
+      "id": "DL-20152(X)",
+      "model": "DL-20152(X)",
+      "entityType": "manufacturer-model",
+      "title": "Mueble de baño TAULA DL-20152(X)",
+      "url": "https://hymobiliario.com/productos/mueble-bano-dl-20152-x/",
+      "image": "/images/manufacturer-models/dl-20152-x.jpg",
+      "manufacturerSource": "https://taula.cn/catalogue-download.html",
+      "pdfPage": 28,
+      "selectionNotes": "Compare el espacio de circulación y el alcance del conjunto de espejo y lavabo; la escena no acredita accesorios incluidos.",
+      "unverified": [
+        "orderdimensions",
+        "materialsconfiguration",
+        "accessories",
+        "stock",
+        "price",
+        "delivery"
+      ]
     }
   ]
 }
